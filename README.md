@@ -1,6 +1,6 @@
 # utils-container
 
-A debian:bookworm-slim based image used for troubleshooting tasks.
+A debian:trixie-slim based image used for troubleshooting tasks.
 
 ## Added packages
 

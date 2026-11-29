@@ -19,7 +19,7 @@ RUN curl -LO "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/s
 RUN curl -Lo witr.deb https://github.com/pranshuparmar/witr/releases/download/v${WITR_VERSION}/witr-${WITR_VERSION}-linux-${TARGETARCH}.deb
 
 # Main image build
-FROM debian:bookworm-slim
+FROM debian:trixie-slim
 
 # Set environment variables
 ENV DEBIAN_FRONTEND=noninteractive
